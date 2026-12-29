@@ -162,6 +162,21 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p>Tous ces projets sont publics et le code est ouvert. Ils donnent une idée concrète de ce que je livre.</p>
+<section id="public-policy-guides-et-public-policy-labs" class="level2">
+<h2 data-anchor-id="public-policy-guides-et-public-policy-labs">Public Policy Guides et Public Policy Labs</h2>
+<p>Les <a href="https://public-policy-guides.github.io/">Public Policy Guides</a> documentent la législation fiscale et sociale, pays par pays : ce que dit le droit, comment il a évolué et d’où vient chaque règle, avec renvoi aux textes officiels. Les guides citent 3 260 textes juridiques, dont 3 097 avec un lien vers le texte.</p>
+<p>Chaque guide est un maillon d’une chaîne qui va de la loi à la simulation :</p>
+<ol type="1">
+<li><strong>Textes</strong> : collecte des journaux officiels et des lois, avec la provenance de chaque fichier.</li>
+<li><strong>Paramètres sourcés</strong> : chaque taux, seuil ou montant est daté et rattaché au texte qui le fixe.</li>
+<li><strong>Modèle</strong> : un modèle de microsimulation OpenFisca calcule impôts, cotisations et prestations ; six modèles sont publiés.</li>
+<li><strong>Explorateur de paramètres</strong> : les valeurs de chaque paramètre, date par date, avec leurs références.</li>
+<li><strong>Guide</strong> : chaque instrument décrit avec son histoire, ses textes et ses montants.</li>
+<li><strong>Public Policy Lab</strong> : un simulateur en ligne pour modifier un paramètre et voir son effet sur des cas types ou sur des données d’enquête auprès des ménages. Six labs fonctionnent, quatre ont une version publique sans connexion (par exemple <a href="https://lab-senegal.tax-benefit.org/">Sénégal</a> et <a href="https://lab-mali.tax-benefit.org/">Mali</a>) ; l’accès aux microdonnées est protégé par authentification.</li>
+</ol>
+<p>Pays couverts : la <a href="https://public-policy-guides.github.io/tunisia/">Tunisie</a>, guide le plus avancé, en français et en arabe ; le Maroc, le Sénégal, le Mali, la Côte d’Ivoire, le Paraguay, l’Égypte et la Jordanie, en cours. Le moteur générique des labs, <a href="https://github.com/public-policy-labs/openfisca-policy-app">openfisca-policy-app</a>, reçoit un adaptateur par pays.</p>
+<p>Les modèles nationaux s’appuient notamment sur <a href="https://github.com/openfisca/openfisca-tunisia">OpenFisca Tunisia</a> et son <a href="https://github.com/openfisca/openfisca-tunisia-pension">module retraites</a>.</p>
+</section>
 <section id="openfisca" class="level2">
 <h2 data-anchor-id="openfisca">OpenFisca</h2>
 <p><a href="https://openfisca.org/fr/">OpenFisca</a> est un logiciel libre qui transforme la législation socio-fiscale en un moteur de calcul. Nous l’avons créé en 2011 à France Stratégie ; il est aujourd’hui développé par une communauté internationale, et je siège au conseil d’administration de l’association.</p>
@@ -176,13 +191,6 @@ ul.task-list li input[type="checkbox"] {
 <p>Les <a href="https://www.ipp.eu/baremes-ipp/">barèmes IPP</a> rassemblent l’historique des paramètres de la législation fiscale et sociale française : taux, plafonds, barèmes, sur plusieurs décennies. Ils sont en accès libre et utilisés par les chercheurs, les administrations et les simulateurs.</p>
 <p>J’ai travaillé à leur passage dans un format ouvert, directement exploitable par les calculateurs socio-fiscaux, et j’ai développé les outils de collecte, de conversion et de publication qui les alimentent. J’ai aussi dirigé le projet CoBaLPP, qui fédère les contributeurs à cette base.</p>
 <p>Les barèmes sont diffusés sur le <a href="https://www.ipp.eu/baremes-ipp/">site de l’IPP</a> et sur <a href="https://db.nomics.world/IPP">DBnomics</a>, où ils sont interrogeables comme des séries statistiques.</p>
-</section>
-<section id="tunisie" class="level2">
-<h2 data-anchor-id="tunisie">Tunisie</h2>
-<ul>
-<li><a href="https://public-policy-guides.github.io/tunisia/">Repères socio-fiscaux de la Tunisie</a> — un ouvrage en ligne, en français et en arabe, qui retrace la fiscalité, les cotisations, les prestations et les retraites depuis l’indépendance, avec les références au Journal officiel. Il fait partie des <a href="https://public-policy-guides.github.io/">Public Policy Guides</a>, qui couvrent aussi le Maroc, l’Égypte, la Jordanie, le Sénégal, la Côte d’Ivoire et le Mali. Travail en cours.</li>
-<li><a href="https://github.com/openfisca/openfisca-tunisia">OpenFisca Tunisia</a> et son <a href="https://github.com/openfisca/openfisca-tunisia-pension">module retraites</a> — modèle de microsimulation de l’impôt sur le revenu, des cotisations sociales et des pensions.</li>
-</ul>
 </section>
 <section id="afrique-de-louest" class="level2">
 <h2 data-anchor-id="afrique-de-louest">Afrique de l’Ouest</h2>
@@ -201,9 +209,14 @@ ul.task-list li input[type="checkbox"] {
 <h2 data-anchor-id="leximpact">LexImpact</h2>
 <p>À l’Assemblée nationale, participation au développement de <a href="https://leximpact.an.fr/">LexImpact</a>, l’application qui permet aux députés d’évaluer l’impact budgétaire et redistributif des amendements qu’ils envisagent de déposer.</p>
 </section>
-<section id="projet-hobby" class="level2">
-<h2 data-anchor-id="projet-hobby">Projet hobby</h2>
-<p><a href="https://benjello.github.io/agenda-culturel-tunis/">Agenda culturel de Tunis</a> — un agenda des concerts, expositions, spectacles et festivals de Tunis, en français, en arabe et en anglais. Les événements sont des fichiers Markdown publiés avec GitHub Pages, alimentés à la main, par formulaire ou par des sources automatiques.</p>
+<section id="projets-personnels" class="level2">
+<h2 data-anchor-id="projets-personnels">Projets personnels</h2>
+<ul>
+<li><a href="https://benjello.github.io/inventaire-patrimoine-tunisien/">Inventaire des biens culturels tunisiens dispersés à l’étranger</a> — un recensement, objet par objet, des biens culturels et archéologiques sortis de Tunisie, avec leur localisation actuelle, la date et le mode de sortie et toutes les sources : 260 fiches détaillées et les 1 383 stèles puniques de Carthage conservées au Louvre. Chaque fiche porte un niveau de preuve et une évaluation de la valeur patrimoniale. Site en français et en arabe.</li>
+<li><a href="https://benjello.github.io/agenda-culturel-tunis/">Agenda culturel de Tunis</a> — concerts, expositions, spectacles et festivals de Tunis, en français, en arabe et en anglais.</li>
+<li><a href="https://benjello.github.io/agenda-nuit-tunis/">ToNight Tunis</a> — son pendant nocturne : clubs, concerts, cabarets, stand-up, festivals.</li>
+</ul>
+<p>Les deux agendas partagent le même moteur : des collecteurs automatiques sur plusieurs dizaines de sources, des propositions par formulaire, des calendriers à suivre par catégorie et par ville, et une application web installable sur téléphone.</p>
 
 
 </section>

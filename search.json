@@ -140,6 +140,13 @@
     "text": "Tous ces projets sont publics et le code est ouvert. Ils donnent une idée concrète de ce que je livre."
   },
   {
+    "objectID": "projets.html#public-policy-guides-et-public-policy-labs",
+    "href": "projets.html#public-policy-guides-et-public-policy-labs",
+    "title": "Projets",
+    "section": "Public Policy Guides et Public Policy Labs",
+    "text": "Public Policy Guides et Public Policy Labs\nLes Public Policy Guides documentent la législation fiscale et sociale, pays par pays : ce que dit le droit, comment il a évolué et d’où vient chaque règle, avec renvoi aux textes officiels. Les guides citent 3 260 textes juridiques, dont 3 097 avec un lien vers le texte.\nChaque guide est un maillon d’une chaîne qui va de la loi à la simulation :\n\nTextes : collecte des journaux officiels et des lois, avec la provenance de chaque fichier.\nParamètres sourcés : chaque taux, seuil ou montant est daté et rattaché au texte qui le fixe.\nModèle : un modèle de microsimulation OpenFisca calcule impôts, cotisations et prestations ; six modèles sont publiés.\nExplorateur de paramètres : les valeurs de chaque paramètre, date par date, avec leurs références.\nGuide : chaque instrument décrit avec son histoire, ses textes et ses montants.\nPublic Policy Lab : un simulateur en ligne pour modifier un paramètre et voir son effet sur des cas types ou sur des données d’enquête auprès des ménages. Six labs fonctionnent, quatre ont une version publique sans connexion (par exemple Sénégal et Mali) ; l’accès aux microdonnées est protégé par authentification.\n\nPays couverts : la Tunisie, guide le plus avancé, en français et en arabe ; le Maroc, le Sénégal, le Mali, la Côte d’Ivoire, le Paraguay, l’Égypte et la Jordanie, en cours. Le moteur générique des labs, openfisca-policy-app, reçoit un adaptateur par pays.\nLes modèles nationaux s’appuient notamment sur OpenFisca Tunisia et son module retraites."
+  },
+  {
     "objectID": "projets.html#openfisca",
     "href": "projets.html#openfisca",
     "title": "Projets",
@@ -152,13 +159,6 @@
     "title": "Projets",
     "section": "Barèmes IPP",
     "text": "Barèmes IPP\nLes barèmes IPP rassemblent l’historique des paramètres de la législation fiscale et sociale française : taux, plafonds, barèmes, sur plusieurs décennies. Ils sont en accès libre et utilisés par les chercheurs, les administrations et les simulateurs.\nJ’ai travaillé à leur passage dans un format ouvert, directement exploitable par les calculateurs socio-fiscaux, et j’ai développé les outils de collecte, de conversion et de publication qui les alimentent. J’ai aussi dirigé le projet CoBaLPP, qui fédère les contributeurs à cette base.\nLes barèmes sont diffusés sur le site de l’IPP et sur DBnomics, où ils sont interrogeables comme des séries statistiques."
-  },
-  {
-    "objectID": "projets.html#tunisie",
-    "href": "projets.html#tunisie",
-    "title": "Projets",
-    "section": "Tunisie",
-    "text": "Tunisie\n\nRepères socio-fiscaux de la Tunisie — un ouvrage en ligne, en français et en arabe, qui retrace la fiscalité, les cotisations, les prestations et les retraites depuis l’indépendance, avec les références au Journal officiel. Il fait partie des Public Policy Guides, qui couvrent aussi le Maroc, l’Égypte, la Jordanie, le Sénégal, la Côte d’Ivoire et le Mali. Travail en cours.\nOpenFisca Tunisia et son module retraites — modèle de microsimulation de l’impôt sur le revenu, des cotisations sociales et des pensions."
   },
   {
     "objectID": "projets.html#afrique-de-louest",
@@ -182,11 +182,11 @@
     "text": "LexImpact\nÀ l’Assemblée nationale, participation au développement de LexImpact, l’application qui permet aux députés d’évaluer l’impact budgétaire et redistributif des amendements qu’ils envisagent de déposer."
   },
   {
-    "objectID": "projets.html#projet-hobby",
-    "href": "projets.html#projet-hobby",
+    "objectID": "projets.html#projets-personnels",
+    "href": "projets.html#projets-personnels",
     "title": "Projets",
-    "section": "Projet hobby",
-    "text": "Projet hobby\nAgenda culturel de Tunis — un agenda des concerts, expositions, spectacles et festivals de Tunis, en français, en arabe et en anglais. Les événements sont des fichiers Markdown publiés avec GitHub Pages, alimentés à la main, par formulaire ou par des sources automatiques."
+    "section": "Projets personnels",
+    "text": "Projets personnels\n\nInventaire des biens culturels tunisiens dispersés à l’étranger — un recensement, objet par objet, des biens culturels et archéologiques sortis de Tunisie, avec leur localisation actuelle, la date et le mode de sortie et toutes les sources : 260 fiches détaillées et les 1 383 stèles puniques de Carthage conservées au Louvre. Chaque fiche porte un niveau de preuve et une évaluation de la valeur patrimoniale. Site en français et en arabe.\nAgenda culturel de Tunis — concerts, expositions, spectacles et festivals de Tunis, en français, en arabe et en anglais.\nToNight Tunis — son pendant nocturne : clubs, concerts, cabarets, stand-up, festivals.\n\nLes deux agendas partagent le même moteur : des collecteurs automatiques sur plusieurs dizaines de sources, des propositions par formulaire, des calendriers à suivre par catégorie et par ville, et une application web installable sur téléphone."
   },
   {
     "objectID": "publications.html",
